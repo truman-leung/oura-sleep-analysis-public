@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oura": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--directory", "${CLAUDE_PROJECT_DIR:-.}", "oura-mcp", "serve"]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Codex-specific settings for this skill (kept out of SKILL.md frontmatter by design).
+# The verifier makes outbound calls to four literature APIs, so it runs only when invoked explicitly.
+interface:
+  display_name: "Biomedical Evidence Verifier"
+  short_description: "PICOT search, retraction screening, GRADE/OCEBM appraisal and Retrieve-Then-Verify citation audit"
+policy:
+  allow_implicit_invocation: false

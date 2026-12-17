@@ -1,0 +1,76 @@
+{
+  "_note": "Fictional example subject for tests and fresh clones. Copy to subject.local.json and fill in real values (gitignored).",
+  "timezone": "America/New_York",
+  "windows": {
+    "early_oura": [
+      "2019-10-02",
+      "2020-01-01"
+    ],
+    "untreated_pre_cpap": [
+      "2020-01-11",
+      "2020-02-21"
+    ],
+    "apap_trial": [
+      "2020-02-26",
+      "2020-03-15"
+    ],
+    "apap_rental_tail": [
+      "2020-03-16",
+      "2020-03-18"
+    ],
+    "clean_pretravel_nasal": [
+      "2020-10-05",
+      "2020-11-15"
+    ],
+    "dise": [
+      "2020-09-28",
+      "2020-10-01"
+    ],
+    "travel": [
+      "2020-11-20",
+      "2020-12-02"
+    ],
+    "post_travel_washout": [
+      "2020-12-03",
+      "2020-12-09"
+    ]
+  },
+  "dates": {
+    "nasal_spray_start": "2020-03-10",
+    "trial_start": "2020-12-04",
+    "ratings_start": "2020-12-09",
+    "bdi_step": "2020-11-01",
+    "bdi_split_from": "2020-08-01",
+    "stage_ref_start": "2020-03-19",
+    "stage_ref_end": "2020-11-15",
+    "trip_out_day1": "2020-11-21",
+    "trip_return_day1": "2020-12-03",
+    "report_from": "2020-10-01",
+    "cpap_window_start": "2020-02-25",
+    "cpap_window_end": "2020-03-16",
+    "cpap_clock_fix_from": "2020-03-08",
+    "jaw_start": "2020-12-10",
+    "isi_start": "2020-12-14"
+  },
+  "user_reported_flags": {},
+  "untreated_reference": {
+    "sleep_score": 70.0,
+    "efficiency": 80.0,
+    "awake_min": 90,
+    "tst_min": 400,
+    "deep_min": 60.0,
+    "rem_min": 90.0,
+    "average_hrv": 30.0,
+    "average_hr": 60.0,
+    "lowest_hr": 52.0
+  },
+  "events": [
+    {
+      "date": "2023-06-01",
+      "label": "Example life event"
+    }
+  ],
+  "daily_dose_tags": [
+    "Examplamine"
+  ]
+}

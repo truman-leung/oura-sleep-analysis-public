@@ -1,0 +1,32 @@
+.oura_cache/
+.oura/
+.venv/
+__pycache__/
+.pytest_cache/
+.superpowers/
+sleep_clinical_compilation.json
+reports/
+.skills_backup_*/
+.literature_cache/
+
+# Personal CPAP export (device serial, nightly health data): kept local
+compiled_OSCAR_for_oura_agent/
+.DS_Store
+.claude/settings.local.json
+*.pyc
+
+# SnoreLab report values (personal health data): kept local
+data/
+
+# Repo = the agent and its tools only. Personal inputs and analysis outputs stay local:
+SUBJECT_CONTEXT.md
+*.edf
+*.EDF
+*.pdf
+*.m4a
+*.jpg
+*.png
+subject.local.json
+# Split personal context (hot file + cold context/): kept local
+SUBJECT_ACTIVE.md
+context/

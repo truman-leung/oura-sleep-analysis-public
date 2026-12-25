@@ -1,0 +1,13 @@
+#!/bin/sh
+# Post each commit to the agent board (context/agent_board.jsonl, gitignored). Never blocks a commit.
+root=$(git rev-parse --show-toplevel) || exit 0
+subject=$(git log -1 --format=%s)
+hash=$(git log -1 --format=%h)
+# One argument per path: split on newlines only, no globbing, no octal quoting of non-ASCII names.
+set -f
+IFS='
+'
+set -- $(git -c core.quotePath=false diff-tree --no-commit-id --name-only -r HEAD | head -20)
+python3 "$root/scripts/agent_board.py" --agent "${AGENT_NAME:-git}" post --kind code \
+  --summary "$hash $subject" --ref "$hash" --files "$@" >/dev/null 2>&1 || true
+exit 0

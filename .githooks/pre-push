@@ -1,0 +1,11 @@
+#!/bin/sh
+# Stop a push that would send personal data (scripts/scan_personal_data.py). A remote you keep private can be
+# exempted on this machine only:  git config --add personalscan.privateUrl <its exact URL>
+# Fails closed: if the scan cannot run, nothing is pushed.
+url=$2
+git config --get-all personalscan.privateUrl | grep -qxF -- "$url" && exit 0
+root=$(git rev-parse --show-toplevel) || exit 1
+python3 "$root/scripts/scan_personal_data.py" --pre-push || {
+  echo "push to $url stopped" >&2
+  exit 1
+}

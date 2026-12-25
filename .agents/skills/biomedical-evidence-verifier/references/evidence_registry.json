@@ -1,0 +1,1061 @@
+[
+ {
+  "key": "kapur2017",
+  "citation": "Kapur VK et al. Clinical practice guideline for diagnostic testing for adult OSA. J Clin Sleep Med 2017",
+  "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline",
+  "year": "2017",
+  "claims": [
+   "Strong against diagnosing OSA from questionnaires, prediction tools or wearables alone",
+   "Attended in-lab PSG over HSAT with significant cardiorespiratory disease, neuromuscular weakness, suspected hypoventilation, chronic opioids, stroke or severe insomnia"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "claim_status": "not checked against full text",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "28162150",
+   "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2017",
+   "doi": "10.5664/jcsm.6506",
+   "flags": []
+  },
+  "pmid": "28162150"
+ },
+ {
+  "key": "patil2019",
+  "citation": "Patil SP et al. Treatment of adult OSA with PAP: AASM clinical practice guideline. J Clin Sleep Med 2019",
+  "title": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline",
+  "year": "2019",
+  "claims": [
+   "PAP recommended for OSA with excessive sleepiness; APAP at home or in-lab titration; CPAP/APAP over BPAP routinely"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "30736887",
+   "title": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2019",
+   "doi": "10.5664/jcsm.7640",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "30736887"
+ },
+ {
+  "key": "badr2025",
+  "citation": "Badr MS et al. Treatment of central sleep apnea in adults: AASM clinical practice guideline. J Clin Sleep Med 2025",
+  "title": "Treatment of central sleep apnea in adults: an American Academy of Sleep Medicine clinical practice guideline",
+  "year": "2025",
+  "claims": [
+   "Conditional for CPAP, BPAP with backup rate, ASV (guarded in HFrEF), low-flow O2, acetazolamide, transvenous phrenic nerve stimulation",
+   "Conditional against BPAP without a backup rate",
+   "Zolpidem and theophylline removed"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "40820608",
+   "title": "Treatment of central sleep apnea in adults: an American Academy of Sleep Medicine clinical practice guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2025",
+   "doi": "10.5664/jcsm.11858",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "40820608"
+ },
+ {
+  "key": "winkelman2025",
+  "citation": "Winkelman JW et al. Treatment of RLS and PLMD: AASM clinical practice guideline. J Clin Sleep Med 2025",
+  "title": "The treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline",
+  "year": "2025",
+  "claims": [
+   "Iron if ferritin <=75 ng/mL or TSAT <20%; IV iron only if ferritin 75-100 ng/mL",
+   "Strong for gabapentin enacarbil, gabapentin, pregabalin, IV ferric carboxymaltose",
+   "Conditional against standard pramipexole, rotigotine, levodopa (augmentation); strong against cabergoline"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "39324694",
+   "title": "Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2025",
+   "doi": "10.5664/jcsm.11390",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "39324694"
+ },
+ {
+  "key": "edinger2021",
+  "citation": "Edinger JD et al. Behavioral and psychological treatments for chronic insomnia: AASM CPG. J Clin Sleep Med 2021",
+  "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
+  "year": "2021",
+  "claims": [
+   "Strong for multicomponent CBT-I",
+   "Conditional against sleep hygiene as single-component therapy"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "33164742",
+   "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2021",
+   "doi": "10.5664/jcsm.8986",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "33164742"
+ },
+ {
+  "key": "riemann2023",
+  "citation": "Riemann D et al. The European Insomnia Guideline 2023. J Sleep Res 2023",
+  "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023",
+  "year": "2023",
+  "claims": [
+   "CBT-I first line; DORAs when CBT-I insufficient",
+   "Against antihistamines, antipsychotics, phytotherapeutics, fast-release melatonin absent circadian factors"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "38016484",
+   "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023.",
+   "journal": "Journal of sleep research",
+   "year": "2023",
+   "doi": "10.1111/jsr.14035",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "38016484"
+ },
+ {
+  "key": "buysse2026",
+  "citation": "Buysse et al. AASM guideline on combined CBT-I and pharmacotherapy. J Clin Sleep Med Apr 2026",
+  "claims": [
+   "Conditional for CBT-I + medication over medication alone; conditional against over CBT-I alone"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "unverified-no-identifier",
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "howell2023",
+  "citation": "Howell M et al. Management of REM sleep behavior disorder: AASM CPG. J Clin Sleep Med 2023",
+  "title": "Management of REM sleep behavior disorder: an American Academy of Sleep Medicine clinical practice guideline",
+  "year": "2023",
+  "claims": [
+   "Bedroom safety first; conditional for clonazepam, IR melatonin, pramipexole, rivastigmine (MCI/PD)"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "36515157",
+   "title": "Management of REM sleep behavior disorder: an American Academy of Sleep Medicine clinical practice guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2023",
+   "doi": "10.5664/jcsm.10424",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "36515157"
+ },
+ {
+  "key": "auger2015",
+  "citation": "Auger RR et al. Treatment of intrinsic circadian rhythm sleep-wake disorders: AASM CPG. J Clin Sleep Med 2015",
+  "title": "Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline",
+  "year": "2015",
+  "claims": [
+   "Against sleep-promoting medication and melatonin in older adults with dementia + ISWRD"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "claim_status": "not checked against full text",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "26414986",
+   "title": "Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2015",
+   "doi": "10.5664/jcsm.5100",
+   "flags": []
+  },
+  "pmid": "26414986"
+ },
+ {
+  "key": "aasm_scoring_v3",
+  "citation": "AASM Manual for the Scoring of Sleep and Associated Events, version 3 (2023)",
+  "note": "Manual, not a journal article: cannot be verified via PubMed",
+  "claims": [
+   "Hypopnea rule 1A: >=30% drop >=10 s with >=3% desaturation or arousal; rule 1B: >=4% desaturation only; RERAs count toward RDI not AHI"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "unverified-no-identifier",
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "dial2025",
+  "citation": "Dial et al. Validation of nocturnal resting heart rate and HRV in consumer wearables. Physiol Rep 2025",
+  "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables",
+  "year": "2025",
+  "claims": [
+   "Oura Ring 4 vs ECG: RMSSD CCC 0.99 (MAPE 5.96%), RHR CCC 0.98 (MAPE 1.94%); 13 healthy adults, 536 nights"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim against the PubMed abstract (2026-12-09); Gen 4 RMSSD CCC 0.99, MAPE 5.96%; Gen 4 RHR CCC 0.98, MAPE 1.94%; 13 adults, 536 nights in abstract",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "40834291",
+   "title": "Validation of nocturnal resting heart rate and heart rate variability in consumer wearables.",
+   "journal": "Physiological reports",
+   "year": "2025",
+   "doi": "10.14814/phy2.70527",
+   "claims_checked": "2026-12-09",
+   "fulltext": "not retrieved; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim",
+  "pmid": "40834291"
+ },
+ {
+  "key": "kinnunen2020",
+  "citation": "Kinnunen H et al. Feasible assessment of recovery and cardiovascular health: accuracy of nocturnal HR and HRV assessed via ring PPG. Physiol Meas 2020",
+  "pmid": "32217820",
+  "claims": [
+   "Ring PPG vs ECG nocturnal HR r^2 0.996, RMSSD r^2 0.980 (N=49)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim against the PubMed abstract (2026-12-09); 49 adults, r2 0.996 (HR) and 0.980 (HRV) in abstract",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Feasible assessment of recovery and cardiovascular health: accuracy of nocturnal HR and HRV assessed via ring PPG in comparison to medical grade ECG.",
+   "journal": "Physiological measurement",
+   "year": "2020",
+   "doi": "10.1088/1361-6579/ab840a",
+   "claims_checked": "2026-12-09",
+   "fulltext": "not retrieved (no open-access full text); abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim"
+ },
+ {
+  "key": "cao2022",
+  "citation": "Cao R et al. Accuracy assessment of Oura Ring nocturnal heart rate and HRV in comparison with ECG. J Med Internet Res 2022",
+  "pmid": "35040799",
+  "claims": [
+   "Ring vs Shimmer3 ECG, 5-min windows: HR r 0.99341, RMSSD r 0.91502 (RMSSD mean bias -14.97 ms) (Table 2)",
+   "Per-night averages: HR r 0.99968, RMSSD r 0.96210 (mean bias -15.88 ms) (Table 3)"
+  ],
+  "claim_source": "Europe PMC open-access full text PMC8808342, Tables 2-3 (2026-12-09). Stored 'HR r 0.992-0.994, RMSSD r 0.937-0.979 with 80% segment validity filtering' not found; retrieved sections were partial (~5.6 KB), so a filtered sub-analysis is not excluded but unverified",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Accuracy Assessment of Oura Ring Nocturnal Heart Rate and Heart Rate Variability in Comparison With Electrocardiography in Time and Frequency Domains: Comprehensive Analysis.",
+   "journal": "Journal of medical Internet research",
+   "year": "2022",
+   "doi": "10.2196/27487",
+   "claims_checked": "2026-12-09",
+   "fulltext": "open access, tables read",
+   "pmcid": "PMC8808342",
+   "flags": []
+  },
+  "claim_status": "supported (full text, Tables 2-3); the range stored earlier was contradicted and has been replaced",
+  "claims_superseded": [
+   "HR r 0.992-0.994, RMSSD r 0.937-0.979 with 80% segment validity filtering"
+  ]
+ },
+ {
+  "key": "svensson2024",
+  "citation": "Svensson T et al. Validity and reliability of the Oura Ring Gen3 with Oura sleep staging algorithm 2.0. Sleep Med 2024",
+  "pmid": "38382312",
+  "claims": [
+   "N=96, 421,045 epochs: sleep sensitivity 94.4-94.5%, wake specificity 73.0-74.6%, PABAK 0.83-0.84"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim against the PubMed abstract (2026-12-09); N=96, 421,045 30-s epochs, sensitivity 94.4%-94.5%, specificity 73.0%-74.6%, PABAK 0.83-0.84 all in abstract",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Validity and reliability of the Oura Ring Generation 3 (Gen3) with Oura sleep staging algorithm 2.0 (OSSA 2.0) when compared to multi-night ambulatory polysomnography: A validation study of 96 participants and 421,045 epochs.",
+   "journal": "Sleep medicine",
+   "year": "2024",
+   "doi": "10.1016/j.sleep.2024.01.020",
+   "claims_checked": "2026-12-09",
+   "fulltext": "not retrieved (no open-access full text); abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim"
+ },
+ {
+  "key": "khan2025",
+  "citation": "Khan et al. The Oura Ring versus medical-grade sleep studies: systematic review and meta-analysis. OTO Open 2025",
+  "pmid": "41230431",
+  "claims": [
+   "6 studies, N=388: TST mean difference -2.97 min (95% CI -10.27 to 4.33)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim against the PubMed abstract (2026-12-09); 6 studies (n = 388), TST MD -2.97 min (95% CI -10.27 to 4.33) in abstract",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "The Oura Ring Versus Medical-Grade Sleep Studies: A Systematic Review and Meta-Analysis.",
+   "journal": "OTO open",
+   "year": "2025",
+   "doi": "10.1002/oto2.70181",
+   "claims_checked": "2026-12-09",
+   "fulltext": "not retrieved; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim"
+ },
+ {
+  "key": "maijala2019",
+  "citation": "Maijala A et al. Nocturnal finger skin temperature in menstrual cycle tracking. BMC Womens Health 2019",
+  "pmcid": "PMC6883568",
+  "claims": [
+   "Luteal-phase finger skin temperature shift ~0.30 C"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Nocturnal finger skin temperature in menstrual cycle tracking: ambulatory pilot study using a wearable Oura ring.",
+   "journal": "BMC women's health",
+   "year": "2019",
+   "pmid": "31783840",
+   "doi": "10.1186/s12905-019-0844-9",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "31783840"
+ },
+ {
+  "key": "clinical_cohort_oura",
+  "citation": "Independent all-comers sleep-lab evaluation of a finger ring tracker (clinical cohort)",
+  "pmcid": "PMC11923143",
+  "claims": [
+   "4-stage (Wake/Light/Deep/REM) accuracy vs PSG: Oura 53.18%, SleepOn 50.48%, Circul 35.06% (abstract)",
+   "Oura REM duration overestimated by 31.56 min (SD 44.04; range -40 to 172) (full text, Results)",
+   "Oura sleep/wake epoch accuracy 85.03%, Kappa 0.43; wake sensitivity 46.19% (full text, Table 3)"
+  ],
+  "claim_source": "Abstract + complete Europe PMC fullTextXML PMC11923143 (2026-12-09). The only Oura kappa reported is 0.43 (2-class sleep/wake); '4-stage kappa 0.31' not found anywhere in the text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Performance of wearable finger ring trackers for diagnostic sleep measurement in the clinical context.",
+   "journal": "Scientific reports",
+   "year": "2025",
+   "pmid": "40108409",
+   "doi": "10.1038/s41598-025-93774-z",
+   "claims_checked": "2026-12-09",
+   "fulltext": "open access, complete XML read",
+   "pmcid": "PMC11923143",
+   "flags": []
+  },
+  "claim_status": "supported (full text) except 4-stage kappa 0.31, which is not in the paper",
+  "pmid": "40108409",
+  "claims_superseded": [
+   "4-stage accuracy 53.18% (kappa 0.31); REM overestimated by +31.56 min"
+  ]
+ },
+ {
+  "key": "mansell2026",
+  "citation": "Mansell et al. Residual AHI from PAP downloads vs polygraphy (3DPiPPIn secondary analysis). Respiration 2026",
+  "pmcid": "PMC13472600",
+  "claims": [
+   "N=98; device AHI underestimates polygraphy (bias 3.6-5.6/h); sensitivity 12% (3 mo) and 21% (6 mo) for AHI >=7/h; specificity 95-97%"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Residual Apnoea-Hypopnoea Index Measurement from Positive Airway Pressure Devices versus Home Polygraphy: A Method Comparison Study Using Real-World Data.",
+   "journal": "Respiration; international review of thoracic diseases",
+   "year": "2026",
+   "pmid": "42348505",
+   "doi": "10.1159/000553192",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "42348505"
+ },
+ {
+  "key": "ni_thomas2022",
+  "citation": "Ni YN, Thomas RJ. Apnea-hypopnea index supplied by CPAP devices: time for standardization? J Clin Sleep Med 2022",
+  "pmid": "33667996",
+  "claims": [
+   "Machine REI_FLOW underestimated manual flow scoring by 10.72 +/- 8.43 events/h"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Apnea-hypopnea index supplied by CPAP devices: time for standardization?",
+   "journal": "Sleep medicine",
+   "year": "2021",
+   "doi": "10.1016/j.sleep.2021.02.019",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "cpap_event_meta2023",
+  "citation": "Accuracy of residual respiratory event detection by CPAPs: a meta-analysis. Sleep Breath 2023",
+  "pmid": "36715836",
+  "claims": [
+   "Modest pooled bias but large percentage error"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Accuracy of residual respiratory event detection by CPAPs: a meta-analysis.",
+   "journal": "Sleep & breathing = Schlaf & Atmung",
+   "year": "2023",
+   "doi": "10.1007/s11325-023-02780-w",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "residual_events2026",
+  "citation": "Prevalence and management of residual respiratory events in OSA on CPAP (prospective, N=273), 2026",
+  "pmid": "42467331",
+  "claims": [
+   "After leak correction AHI_flow >10/h in 19/273 (~7%); 15/19 insufficient pressure, 4/19 central/CSR or COMISA; oronasal masks worse"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Prevalence and management of residual respiratory events in OSA patients treated with CPAP: a prospective observational clinical experience.",
+   "journal": "Sleep & breathing = Schlaf & Atmung",
+   "year": "2026",
+   "doi": "10.1007/s11325-026-03767-z",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "mouth_leak2025",
+  "citation": "Mouth leak is associated with sleep fragmentation during nasal CPAP. Ann Am Thorac Soc 2025",
+  "title": "Mouth Leak Is Associated with Sleep Fragmentation During Nasal Continuous Positive Airway Pressure Treatment of Obstructive Sleep Apnea",
+  "claims": [
+   "Mouth leak ends abruptly with arousal and mouth closure; associated with fragmentation"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "39499768",
+   "title": "Mouth Leak Is Associated with Sleep Fragmentation During Nasal Continuous Positive Airway Pressure Treatment of Obstructive Sleep Apnea and May Be Detected by Leak Waveform Analysis.",
+   "journal": "Annals of the American Thoracic Society",
+   "year": "2025",
+   "doi": "10.1513/AnnalsATS.202404-425OC",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "39499768"
+ },
+ {
+  "key": "rhee2025_mouthtape",
+  "citation": "Rhee et al. Mouth taping systematic review. PLOS One 2025",
+  "title": "mouth taping systematic review",
+  "year": "2025",
+  "claims": [
+   "10 studies, N=213; 4/10 warned of asphyxiation risk with nasal obstruction or regurgitation; advise against indiscriminate use"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "unverified-not-found",
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "mouthtape_cpap2025",
+  "citation": "The role of mouth tape for CPAP use in patients with OSA. J Clin Sleep Med 2025",
+  "pmid": "40963295",
+  "claims": [
+   "Improved sleep quality with mouth tape in selected mouth-breathing CPAP users"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "The role of mouth tape for CPAP use in patients with mouth breathing and OSA.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2025",
+   "doi": "10.5664/jcsm.11870",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "mesa_ifl",
+  "citation": "Inspiratory flow limitation and daytime sleepiness in MESA (AHI <15)",
+  "pmcid": "PMC11298983",
+  "claims": [
+   "+2 SD (+19.2%) flow-limited sleep time: OR 2.04 (95% CI 1.17-3.55) for ESS >=11; robust to AHI, hypoxic burden, arousal adjustment"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Flow Limitation Is Associated with Excessive Daytime Sleepiness in Individuals without Moderate or Severe Obstructive Sleep Apnea.",
+   "journal": "Annals of the American Thoracic Society",
+   "year": "2024",
+   "pmid": "38530665",
+   "doi": "10.1513/AnnalsATS.202308-710OC",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "38530665"
+ },
+ {
+  "key": "genta2017",
+  "citation": "Genta PR et al. Airflow shape is associated with the pharyngeal structure causing OSA. Chest 2017",
+  "pmcid": "PMC5812772",
+  "claims": [
+   "N=31: NED <34.4% (median 19%) tongue base, 100% sens/92% spec; NED >=60.5% (median 89%) epiglottis, AUC 0.96; palatal median 45%, lateral wall 50%"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Airflow Shape Is Associated With the Pharyngeal Structure Causing OSA.",
+   "journal": "Chest",
+   "year": "2017",
+   "pmid": "28651794",
+   "doi": "10.1016/j.chest.2017.06.017",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "28651794"
+ },
+ {
+  "key": "azarbarzin2018",
+  "citation": "Azarbarzin A et al. Palatal prolapse as a signature of expiratory flow limitation and inspiratory palatal collapse. Eur Respir J 2018",
+  "pmid": "29444914",
+  "claims": [
+   "Expiratory truncation predicts isolated inspiratory palatal collapse with ~90% accuracy"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Palatal prolapse as a signature of expiratory flow limitation and inspiratory palatal collapse in patients with obstructive sleep apnoea.",
+   "journal": "The European respiratory journal",
+   "year": "2018",
+   "doi": "10.1183/13993003.01419-2017",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "ifl_noninvasive",
+  "citation": "Noninvasive identification of inspiratory flow limitation in sleep studies (consensus/methods)",
+  "pmcid": "PMC5566295",
+  "claims": [
+   "Visual IFL: flattening/scooping, inspiratory duty-cycle prolongation"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "An Official American Thoracic Society Workshop Report: Noninvasive Identification of Inspiratory Flow Limitation in Sleep Studies.",
+   "journal": "Annals of the American Thoracic Society",
+   "year": "2017",
+   "pmid": "28665698",
+   "doi": "10.1513/AnnalsATS.201704-318WS",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "28665698"
+ },
+ {
+  "key": "messineo2026",
+  "citation": "Messineo, Noah, White. End-expiratory airway collapse and expiratory pressure relief. J Clin Sleep Med 2026",
+  "claims": [
+   "Pharyngeal area is smallest at end-expiration"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "unverified-no-identifier",
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "grad_genta2026",
+  "citation": "Grad, Genta et al. Expiratory pressure alleviation on CPAP: randomized study. Chest 2026 (NCT05219591)",
+  "nct": "NCT05219591",
+  "claims": [
+   "EPA level 3 on fixed CPAP: residual events 1.3 -> 3.7/h; no adherence difference (~7 h/night) [abstract summary]"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-clinicaltrials.gov",
+  "retrieved": {
+   "source": "clinicaltrials.gov",
+   "title": "Obstructive Sleep Apnea Treatment With CPAP With and Without the Use of Expiratory Pressure Relief Technology",
+   "status": "UNKNOWN"
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "tecsa_lower_ipap",
+  "citation": "Treatment-emergent central sleep apnea resolves with lower inspiratory pressure (2025)",
+  "pmid": "39655462",
+  "claims": [
+   "Lowering inspiratory relative to expiratory pressure (e.g., V-Com) resolved nearly all evaluated TECSA"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Treatment-emergent central sleep apnea resolves with lower inspiratory pressure.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2025",
+   "doi": "10.5664/jcsm.11492",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "ayappa1999",
+  "citation": "Ayappa I et al. Cardiogenic oscillations on the airflow signal during CPAP as a marker of central apnea. Chest 1999",
+  "title": "Cardiogenic oscillations on the airflow signal during continuous positive airway pressure as a marker of central apnea",
+  "year": "1999",
+  "claims": [
+   "N=52, 648 apneas: definite cardiogenic oscillations in 60% of central vs 0% of obstructive apneas"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "10492268",
+   "title": "Cardiogenic oscillations on the airflow signal during continuous positive airway pressure as a marker of central apnea.",
+   "journal": "Chest",
+   "year": "1999",
+   "doi": "10.1378/chest.116.3.660",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "10492268"
+ },
+ {
+  "key": "javaheri2023_hypopnea",
+  "citation": "Distinguishing central from obstructive hypopneas on a clinical PSG. J Clin Sleep Med 2023",
+  "pmcid": "PMC10071374",
+  "claims": [
+   "Central hypopneas: smooth crescendo-decrescendo, no flattening/snore, arousal at hyperpnea peak"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Distinguishing central from obstructive hypopneas on a clinical polysomnogram.",
+   "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+   "year": "2023",
+   "pmid": "36661093",
+   "doi": "10.5664/jcsm.10420",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "36661093"
+ },
+ {
+  "key": "mutombe2026_csr",
+  "citation": "Mutombe et al. Cheyne-Stokes respiration detected via CPAP devices as a digital biomarker (review) 2026",
+  "pmcid": "PMC13156490",
+  "claims": [
+   "Systematic review (5 studies, SWiM): incident CPAP-detected CSR associated with serious cardiac events, adjusted OR 5.74 (95% CI 2.08-16.83) at 12 months; detection bias noted",
+   "Day-to-day CSR instability (SD-CSB%) predicted acute HF decompensation, AUC 0.919"
+  ],
+  "claim_source": "Europe PMC open-access full text PMC13156490, Results and evidence table (2026-12-09). Burden is reported as correlated with BNP, LVEF, eGFR, HF hospitalisations and events, without a per-night effect size",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Cheyne-Stokes respiration detected via CPAP devices as a digital biomarker for heart failure in obstructive sleep apnoea: systematic review.",
+   "journal": "Sleep advances : a journal of the Sleep Research Society",
+   "year": "2026",
+   "pmid": "42111656",
+   "doi": "10.1093/sleepadvances/zpag042",
+   "claims_checked": "2026-12-09",
+   "fulltext": "open access, read",
+   "pmcid": "PMC13156490",
+   "flags": []
+  },
+  "claim_status": "partly supported (full text): aOR 5.74 and AUC 0.919 verbatim; '+5% per CSR night' not found",
+  "pmid": "42111656",
+  "claims_superseded": [
+   "Incident CPAP-CSR aOR 5.74 for serious cardiac events; +5% per CSR night; SD-CSB% spike AUC 0.919 for acute HF"
+  ]
+ },
+ {
+  "key": "saito2022_csr",
+  "citation": "Saito & Takamatsu 2022: CSR cycle length and heart failure",
+  "claims": [
+   "Cycle length >68.9 s discriminated HF-CSR, AUC 0.954"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "unverified-no-identifier",
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "shhs_hrv2020",
+  "citation": "Nocturnal heart rate variability in obstructive sleep apnoea (Sleep Heart Health Study). J Thorac Dis 2020",
+  "pmid": "33214918",
+  "claims": [
+   "Arousal index independently positively associated with nocturnal HRV (SDNNIDX coef 0.42, P=0.002), n=258 OSA patients (cross-sectional)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim against the PubMed abstract (2026-12-09); arousal index coef = 0.42, P = 0.002 with SDNNIDX, n = 258; the abstract says 'independently positively associated', not 'increased'",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Nocturnal heart rate variability in obstructive sleep apnoea: a cross-sectional analysis of the Sleep Heart Health Study.",
+   "journal": "Journal of thoracic disease",
+   "year": "2020",
+   "doi": "10.21037/jtd-cus-2020-005",
+   "claims_checked": "2026-12-09",
+   "fulltext": "not retrieved; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract), wording tightened",
+  "claims_superseded": [
+   "Arousal index independently increased nocturnal HRV (SDNNIDX coefficient +0.42, p=0.002), N=258"
+  ]
+ },
+ {
+  "key": "cpap_hrv2024",
+  "citation": "The effect of CPAP therapy on heart rate variability in patients with OSA (2024)",
+  "pmid": "38469284",
+  "claims": [
+   "n=37 OSA (mean BMI 33.96) on CPAP: night-rest (22:00-6:00) rMSSD 39.68 -> 30.41 ms (p<0.05); entire-day rMSSD 34.46 -> 26.98 ms (ns) (Table 3)",
+   "Higher PAP pressures correlated inversely with the change in rMSSD, SDNN and SDSD, mainly at night and in N3 (abstract)"
+  ],
+  "claim_source": "Europe PMC open-access full text PMC10899982, Table 3 and Results (2026-12-09). Stored 'RMSSD 29.5 -> 26.0 ms, HR 78 -> 74 bpm' not found; night mRR 954.46 -> 970.69 ms (ns) implies ~63 -> ~62 bpm",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "The effect of CPAP therapy on heart rate variability in patients with obstructive sleep apnea.",
+   "journal": "Sleep and biological rhythms",
+   "year": "2023",
+   "doi": "10.1007/s41105-022-00424-2",
+   "claims_checked": "2026-12-09",
+   "fulltext": "open access, tables read",
+   "pmcid": "PMC10899982",
+   "flags": []
+  },
+  "claim_status": "supported (full text, Table 3); the numbers stored earlier were contradicted and have been replaced",
+  "claims_superseded": [
+   "Effective CPAP decreased nocturnal RMSSD (e.g. 29.5 -> 26.0 ms) and mean HR (78 -> 74 bpm)"
+  ]
+ },
+ {
+  "key": "cpap_ans2023",
+  "citation": "Impact of CPAP therapy on the autonomic nervous system (review)",
+  "pmcid": "PMC10740859",
+  "claims": [
+   "Long-term CPAP effect on ANS (24 h Holter HRV) more pronounced at night, in men, and with arterial hypertension (single cohort, severe OSA)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim against the PubMed abstract; Europe PMC full text PMC10740859 (2026-12-09). Single prospective controlled cohort (24 h Holter), so 'varies by trial' was not something it could show",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "Impact of CPAP Therapy on the Autonomic Nervous System.",
+   "journal": "Biomedicines",
+   "year": "2023",
+   "pmid": "38137432",
+   "doi": "10.3390/biomedicines11123210",
+   "claims_checked": "2026-12-09",
+   "fulltext": "open access, read",
+   "pmcid": "PMC10740859",
+   "flags": []
+  },
+  "claim_status": "supported (abstract + full text), claim reworded to what one cohort can show",
+  "pmid": "38137432",
+  "claims_superseded": [
+   "CPAP effects on HRV vary by trial and time of day"
+  ]
+ },
+ {
+  "key": "solelhac2023",
+  "citation": "Solelhac G et al. Pulse wave amplitude drops index: a biomarker of cardiovascular risk in OSA. AJRCCM 2023",
+  "title": "Pulse Wave Amplitude Drops Index: A Biomarker of Cardiovascular Risk in Obstructive Sleep Apnea",
+  "year": "2023",
+  "claims": [
+   "Low PWAD index predicted CV events (HypnoLaus HR 2.16-2.35)"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "37017487",
+   "title": "Pulse Wave Amplitude Drops Index: A Biomarker of Cardiovascular Risk in Obstructive Sleep Apnea.",
+   "journal": "American journal of respiratory and critical care medicine",
+   "year": "2023",
+   "doi": "10.1164/rccm.202206-1223OC",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "37017487"
+ },
+ {
+  "key": "jmir2024_bias",
+  "citation": "Mitigating cognitive biases in clinical decision-making through multi-agent conversations using LLMs. J Med Internet Res 2024",
+  "doi": "10.2196/59439",
+  "claims": [
+   "Devil's advocate / role-based agents raised top-2 accuracy from 0/80 to 61/80 in 16 bias case reports"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-crossref",
+  "retrieved": {
+   "source": "crossref",
+   "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study",
+   "journal": "Journal of Medical Internet Research",
+   "year": "2024",
+   "first_author": "Ke",
+   "authors": [
+    "Ke",
+    "Yang",
+    "Lie",
+    "Lim",
+    "Ning",
+    "Li"
+   ],
+   "type": "journal-article",
+   "update_to": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "sourcecheckup2025",
+  "citation": "Wu K et al. An automated framework for assessing how well LLMs cite relevant medical references. Nat Commun 2025",
+  "title": "An automated framework for assessing how well LLMs cite relevant medical references",
+  "year": "2025",
+  "claims": [
+   "50-90% of LLM medical responses not fully supported by cited sources"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "40240349",
+   "title": "An automated framework for assessing how well LLMs cite relevant medical references.",
+   "journal": "Nature communications",
+   "year": "2025",
+   "doi": "10.1038/s41467-025-58551-6",
+   "flags": []
+  },
+  "claim_status": "not checked against full text",
+  "pmid": "40240349"
+ },
+ {
+  "key": "craft_md",
+  "citation": "An evaluation framework for clinical use of large language models in patient interaction tasks (CRAFT-MD). Nat Med 2025",
+  "pmid": "39747685",
+  "claims": [
+   "Conversational evaluation framework for clinical LLMs"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "title": "An evaluation framework for clinical use of large language models in patient interaction tasks.",
+   "journal": "Nature medicine",
+   "year": "2025",
+   "doi": "10.1038/s41591-024-03328-5",
+   "flags": []
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "noharm",
+  "citation": "NOHARM benchmark (Stanford/Harvard ARISE 2026)",
+  "note": "Benchmark/report, likely not indexed in PubMed",
+  "claims": [
+   "Up to 22.2% severe harm; omissions 76.6% of severely harmful errors"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "unverified-no-identifier",
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "oura_psg_nct",
+  "citation": "Oura ring PSG validation study",
+  "nct": "NCT07908199",
+  "claims": [
+   "Registered Nov 2026 per user doc"
+  ],
+  "claim_source": "user-supplied architecture doc (2026-12-07); numbers not checked against the paper's full text",
+  "metadata_status": "verified-clinicaltrials.gov",
+  "retrieved": {
+   "source": "clinicaltrials.gov",
+   "title": "Oura Ring OA15 Validation",
+   "status": "RECRUITING"
+  },
+  "claim_status": "not checked against full text"
+ },
+ {
+  "key": "azarbarzin2021_dhr",
+  "citation": "Azarbarzin A et al. The sleep apnea-specific pulse-rate response predicts cardiovascular morbidity and mortality. Am J Respir Crit Care Med 2021",
+  "title": "The Sleep Apnea-Specific Pulse-Rate Response Predicts Cardiovascular Morbidity and Mortality.",
+  "year": "2021",
+  "claims": [
+   "Event-locked pulse-rate response to apneas/hypopneas (\u0394HR), PSG-scored; MESA N = 1,395 (U-shaped with subclinical CVD biomarkers) and SHHS N = 4,575 (outcomes)",
+   "SHHS, high (upper-quartile) vs midrange \u0394HR: nonfatal CVD aHR 1.60 [1.28-2.00], fatal CVD 1.68 [1.22-2.30], all-cause mortality 1.29 [1.07-1.55]",
+   "Risk higher with substantial hypoxic burden and exclusively observed in nonsleepy individuals (abstract)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim (2026-12-16): abstract numbers verbatim; volume/pages not returned by esummary/Crossref here (user-supplied 203:1546-1555 unverified)",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "33406013",
+   "title": "The Sleep Apnea-Specific Pulse-Rate Response Predicts Cardiovascular Morbidity and Mortality.",
+   "journal": "American journal of respiratory and critical care medicine",
+   "year": "2021",
+   "doi": "10.1164/rccm.202010-3900OC",
+   "pmcid": "PMC8483223",
+   "claims_checked": "2026-12-16",
+   "fulltext": "not retrieved; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim; prognostic stratifier in OSA cohorts, not a treatment-response marker",
+  "pmid": "33406013"
+ },
+ {
+  "key": "blanchard2025_dhroxi",
+  "citation": "Blanchard M et al. Heart rate response and cardiovascular risk during obstructive sleep apnoea: an easy biomarker derived from pulse oximetry. Eur Respir J 2025",
+  "title": "Heart rate response and cardiovascular risk during obstructive sleep apnoea: an easy biomarker derived from pulse oximetry.",
+  "year": "2025",
+  "claims": [
+   "Oximetry-derived pulse-rate response to desaturations (\u0394HRoxi) and \u0394HR in PLSC (n=5002) and HypnoLaus (n=1307); outcome MACEs",
+   "High vs midrange \u0394HRoxi: MACE HR 1.42, 95% CI 1.18-1.71 (PLSC); HR 1.72, 95% CI 1.03-2.87 (HypnoLaus); similar for high \u0394HR",
+   "Among 2718 PAP-treated PLSC patients, association of PAP adherence with MACEs was modified by baseline \u0394HR and \u0394HRoxi (p interaction <0.05)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim (2026-12-16)",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "39978860",
+   "title": "Heart rate response and cardiovascular risk during obstructive sleep apnoea: an easy biomarker derived from pulse oximetry.",
+   "journal": "The European respiratory journal",
+   "year": "2025",
+   "doi": "10.1183/13993003.01883-2024",
+   "pmcid": "PMC12056247",
+   "claims_checked": "2026-12-16",
+   "fulltext": "available PMC12056247; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim",
+  "pmid": "39978860"
+ },
+ {
+  "key": "kim2020_mad_hrv",
+  "citation": "Kim JW, Kwon SO, Lee WH. Nocturnal heart rate variability may be useful for determining the efficacy of mandibular advancement devices for OSA. Sci Rep 2020",
+  "title": "Nocturnal heart rate variability may be useful for determining the efficacy of mandibular advancement devices for obstructive sleep apnea.",
+  "year": "2020",
+  "claims": [
+   "Retrospective, 58 adults with OSA (mean AHI 41), PSG ECG at baseline and 3 months on MAD: average NN interval 949.3 -> 988.4 ms (P = 0.001), LFnu 70.5 -> 67.4 and HFnu 29.5 -> 32.6 (P = 0.022) (Table 2)",
+   "RMSSD did not change: 58.3 \u00b1 45.5 -> 48.4 \u00b1 36.8 ms (P = 0.140) (Table 2)",
+   "Responders (34; AHI fall >50% and <20/h): NN interval and HFnu rose, LFnu fell; non-responders (24): no HRV change. ANCOVA between groups (age, sex, BMI) significant only for total power and LF; RMSSD change P = 0.750 (Table 6)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + fulltext (europepmc) + verify-claim (2026-12-16)",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "31974381",
+   "title": "Nocturnal heart rate variability may be useful for determining the efficacy of mandibular advancement devices for obstructive sleep apnea.",
+   "journal": "Scientific reports",
+   "year": "2020",
+   "doi": "10.1038/s41598-020-57780-7",
+   "pmcid": "PMC6978379",
+   "claims_checked": "2026-12-16",
+   "fulltext": "read: Results, Tables 2, 4, 6",
+   "flags": []
+  },
+  "claim_status": "supported (full text) with corrections: 'distinguishes responders' holds for within-group change; adjusted between-group difference only TP and LF; no RMSSD effect. Table 6 group sizes (36/22) differ from text (34/24)",
+  "pmid": "31974381"
+ },
+ {
+  "key": "ucak2024_sleepy_hrv",
+  "citation": "Ucak S et al. Heart rate variability analysis in obstructive sleep apnea patients with daytime sleepiness. Sleep 2024",
+  "title": "Heart rate variability analysis in obstructive sleep apnea patients with daytime sleepiness.",
+  "year": "2024",
+  "claims": [
+   "Sydney Sleep Biobank, PSG ECG during N2: 421 OSA patients (BMI 33, AHI 21), sleepy (ESS \u2265 10, n=119) vs non-sleepy (n=302)",
+   "Sleepy patients had lower RMSSD (p = 0.028), total power, LF and HF (p = 0.010); authors describe a trend toward parasympathetic withdrawal; cross-sectional"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + fulltext + verify-claim (2026-12-16)",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "38531670",
+   "title": "Heart rate variability analysis in obstructive sleep apnea patients with daytime sleepiness.",
+   "journal": "Sleep",
+   "year": "2024",
+   "doi": "10.1093/sleep/zsae075",
+   "pmcid": "PMC11168755",
+   "claims_checked": "2026-12-16",
+   "fulltext": "Results read",
+   "flags": []
+  },
+  "claim_status": "supported (abstract and full-text Results): every number verbatim",
+  "pmid": "38531670"
+ },
+ {
+  "key": "ucak2024_mas_hrv",
+  "citation": "Ucak S et al. Effect of mandibular advancement splint therapy on cardiac autonomic function in OSA. Sleep Breath 2024",
+  "title": "Effect of mandibular advancement splint therapy on cardiac autonomic function in obstructive sleep apnoea.",
+  "year": "2024",
+  "claims": [
+   "101 OSA patients, PSG ECG (N2) before and after MAS (4.0 \u00b1 3.2 months): no significant change in time-domain HRV markers; small frequency-domain shifts",
+   "Change in NN interval correlated with change in AHI (lengthening of NN intervals with successful treatment)"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim (2026-12-16)",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "37770793",
+   "title": "Effect of mandibular advancement splint therapy on cardiac autonomic function in obstructive sleep apnoea.",
+   "journal": "Sleep & breathing = Schlaf & Atmung",
+   "year": "2024",
+   "doi": "10.1007/s11325-023-02924-y",
+   "pmcid": "PMC10955011",
+   "claims_checked": "2026-12-16",
+   "fulltext": "not retrieved; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract); counter-evidence for an RMSSD response to MAD",
+  "pmid": "37770793"
+ },
+ {
+  "key": "dissanayake2022_ans_meta",
+  "citation": "Dissanayake HU et al. The effect of OSA therapy on cardiovascular autonomic function: systematic review and meta-analysis. Sleep 2022",
+  "title": "The effect of obstructive sleep apnea therapy on cardiovascular autonomic function: a systematic review and meta-analysis.",
+  "year": "2022",
+  "claims": [
+   "43 studies (39 meta-analysed; PAP, oral appliance, positional, weight loss, surgery): no significant effect on HRV (Hedges' g 0.02; -0.32, 0.36, n = 14 studies)",
+   "Large decrease in muscle sympathetic nerve activity (Hedges' g = -1.08); mostly non-randomized, significant risk of bias"
+  ],
+  "claim_source": "pubmed_rtv.py fetch + verify-claim (2026-12-16)",
+  "metadata_status": "verified-pubmed",
+  "retrieved": {
+   "source": "pubmed",
+   "pmid": "36107126",
+   "title": "The effect of obstructive sleep apnea therapy on cardiovascular autonomic function: a systematic review and meta-analysis.",
+   "journal": "Sleep",
+   "year": "2022",
+   "doi": "10.1093/sleep/zsac210",
+   "pmcid": "PMC9742902",
+   "claims_checked": "2026-12-16",
+   "fulltext": "not retrieved; abstract sufficient",
+   "flags": []
+  },
+  "claim_status": "supported (abstract): every number verbatim; counter-evidence for HRV as a treatment-response marker",
+  "pmid": "36107126"
+ }
+]
